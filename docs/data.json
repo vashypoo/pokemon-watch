@@ -1,1 +1,1 @@
-{"scope": "store-wide-pokemon-tcg", "products": {}, "events": [], "status": {"lastCheck": "2026-12-11T11:04:50+00:00", "ok": true, "fails": 0, "count": 0, "message": "", "lastFound": null}}
+{"scope": "store-wide-pokemon-tcg", "products": {}, "events": [], "status": {"lastCheck": "2026-12-12T04:08:41+00:00", "ok": false, "fails": 1, "count": 0, "message": "Couldn't read the store (HTTPError). Retrying next hour.", "lastFound": null}}
